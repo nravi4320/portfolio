@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ravi Kiran Nutikattu — Senior System Architect</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__logo" href="#hero">RKN</a>
+      <ul class="nav__links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__content">
+      <span class="hero__badge">&#x2022; Open to opportunities</span>
+      <h1 class="hero__name">Ravi Kiran<br /><span>Nutikattu</span></h1>
+      <p class="hero__tagline">Senior System Architect &amp; Pega Expert crafting scalable enterprise solutions that drive real business impact.</p>
+      <div class="hero__meta">
+        <span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z"/><circle cx="12" cy="9" r="2.5"/></svg>
+          Utrecht, Netherlands
+        </span>
+        <span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          10+ Years Experience
+        </span>
+      </div>
+      <div class="hero__cta">
+        <a href="#contact" class="btn btn--primary">Get in Touch</a>
+        <a href="#projects" class="btn btn--ghost">See My Work</a>
+      </div>
+    </div>
+    <div class="hero__visual" aria-hidden="true">
+      <div class="hero__glow"></div>
+      <div class="hero__ring hero__ring--1"></div>
+      <div class="hero__ring hero__ring--2"></div>
+      <div class="hero__ring hero__ring--3"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__image-wrap reveal">
+          <img
+            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=480&q=80"
+            alt="Ravi Kiran Nutikattu"
+            class="about__image"
+          />
+          <div class="about__image-accent"></div>
+        </div>
+        <div class="about__content reveal">
+          <span class="section__label">About Me</span>
+          <h2 class="section__title">Bridging Business &amp; Technology</h2>
+          <p>I'm an experienced Systems Architect with a demonstrated history in enterprise software and financial services. Currently working at <strong>Rabobank</strong> in Utrecht, I specialise in Pega-based solutions, business process automation, and enterprise integration.</p>
+          <p>With over a decade of hands-on experience, I bridge the gap between complex business requirements and scalable technical solutions — delivering high-impact, low-code platforms that drive real results across the Netherlands and beyond.</p>
+          <p>When I'm not architecting systems, I'm mentoring the next generation of engineers and staying sharp on the evolving landscape of enterprise technology and AI-driven automation.</p>
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__number">10+</span>
+              <span class="stat__label">Years Experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">2</span>
+              <span class="stat__label">Pega Certifications</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number">500+</span>
+              <span class="stat__label">Connections</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <span class="section__label">Work</span>
+      <h2 class="section__title">Featured Projects</h2>
+      <div class="projects__grid">
+
+        <article class="project-card reveal">
+          <div class="project-card__image-wrap">
+            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&q=80" alt="Banking Automation Platform" class="project-card__image" loading="lazy" />
+            <div class="project-card__overlay">
+              <div class="project-card__tags">
+                <span>Pega</span><span>BPM</span><span>Banking</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Banking Automation Platform</h3>
+            <p class="project-card__desc">Led the architectural design of a Pega-based automation platform at Rabobank, streamlining core banking processes and improving customer journeys at scale.</p>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card__image-wrap">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" alt="Enterprise Integration Suite" class="project-card__image" loading="lazy" />
+            <div class="project-card__overlay">
+              <div class="project-card__tags">
+                <span>Integration</span><span>APIs</span><span>Architecture</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Enterprise Integration Suite</h3>
+            <p class="project-card__desc">Designed and delivered a robust enterprise integration framework connecting legacy systems with modern microservices, reducing operational overhead by 40%.</p>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card__image-wrap">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80" alt="Low-Code CRM Transformation" class="project-card__image" loading="lazy" />
+            <div class="project-card__overlay">
+              <div class="project-card__tags">
+                <span>Low-Code</span><span>CRM</span><span>Pega</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Low-Code CRM Transformation</h3>
+            <p class="project-card__desc">Architected a complete CRM modernisation using Pega's low-code platform, cutting delivery timelines by 60% while maintaining enterprise-grade quality and compliance.</p>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card__image-wrap">
+            <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=600&q=80" alt="Process Automation Framework" class="project-card__image" loading="lazy" />
+            <div class="project-card__overlay">
+              <div class="project-card__tags">
+                <span>Automation</span><span>BPM</span><span>Consulting</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-card__body">
+            <h3 class="project-card__title">Process Automation Framework</h3>
+            <p class="project-card__desc">Built a reusable automation framework adopted across multiple clients in India and Europe, enabling faster onboarding and consistent architecture standards.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <span class="section__label">Expertise</span>
+      <h2 class="section__title">Skills &amp; Technologies</h2>
+      <div class="skills__wrapper">
+
+        <div class="skills__category reveal">
+          <h3 class="skills__cat-title">Platform &amp; Architecture</h3>
+          <div class="skills__tags">
+            <span class="tag">Pega PRPC</span>
+            <span class="tag">Pega BPM</span>
+            <span class="tag">Pega Decisioning</span>
+            <span class="tag">Enterprise Architecture</span>
+            <span class="tag">Microservices</span>
+            <span class="tag">System Integration</span>
+          </div>
+        </div>
+
+        <div class="skills__category reveal">
+          <h3 class="skills__cat-title">Development &amp; Tools</h3>
+          <div class="skills__tags">
+            <span class="tag">Java</span>
+            <span class="tag">REST APIs</span>
+            <span class="tag">XML / JSON</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Git</span>
+            <span class="tag">CI/CD</span>
+          </div>
+        </div>
+
+        <div class="skills__category reveal">
+          <h3 class="skills__cat-title">Domain Knowledge</h3>
+          <div class="skills__tags">
+            <span class="tag">Financial Services</span>
+            <span class="tag">Banking</span>
+            <span class="tag">Process Automation</span>
+            <span class="tag">Low-Code Development</span>
+            <span class="tag">Agile / Scrum</span>
+            <span class="tag">Technical Leadership</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="contact__inner reveal">
+        <span class="section__label">Contact</span>
+        <h2 class="section__title">Let's Work Together</h2>
+        <p class="contact__sub">Have a project in mind or want to discuss architecture challenges? I'd love to hear from you.</p>
+        <a href="mailto:ravikirannutikattu@email.com" class="contact__email">ravikirannutikattu@email.com</a>
+        <div class="contact__socials">
+          <a href="https://www.linkedin.com/in/ravikirannutikattu/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            LinkedIn
+          </a>
+          <a href="mailto:ravikirannutikattu@email.com" class="social-link" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            Email
+          </a>
+          <a href="https://github.com/" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Ravi Kiran Nutikattu. Designed &amp; built with care.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
